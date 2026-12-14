@@ -1,0 +1,350 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>أحمد محمد — تطبيقات أندرويد ومواقع</title>
+<meta name="description" content="أحمد محمد، مطوّر من قنا. ببرمج تطبيقات أندرويد ومواقع.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="أحمد محمد — تطبيقات أندرويد ومواقع">
+<meta property="og:description" content="ببرمج تطبيقات أندرويد ومواقع. شوف الشغل اللي عملته.">
+<meta property="og:image" content="https://qwaszxcvb349-arch.github.io/og.png">
+<meta property="og:url" content="https://qwaszxcvb349-arch.github.io/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f6f4ee">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%2312161c'/%3E%3Ctext x='50' y='73' font-size='62' font-family='Tahoma,sans-serif' font-weight='bold' text-anchor='middle' fill='%23c4851c'%3E%D8%A3%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#f6f4ee;
+    --ink:#12161c;
+    --muted:#5d6673;
+    --line:rgba(18,22,28,.12);
+    --card:#fffefb;
+    --accent:#c4851c;
+    --wa:#1faa54;
+    --radius:22px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+  body{
+    margin:0;
+    overflow-x:hidden;
+    background:var(--paper);
+    color:var(--ink);
+    font-family:"IBM Plex Sans Arabic","Segoe UI",Tahoma,system-ui,sans-serif;
+    font-size:17px;
+    line-height:1.7;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:inherit;text-decoration:none}
+  img{max-width:100%;display:block}
+  .wrap{width:100%;max-width:1060px;margin:0 auto;padding:0 20px}
+
+  /* ---------- hero ---------- */
+  .hero{position:relative;padding-block:clamp(40px,9vw,84px) clamp(28px,6vw,48px);overflow:hidden}
+  .hero::before{
+    content:"";position:absolute;inset-inline-start:-10%;top:-160px;width:520px;height:520px;
+    background:radial-gradient(circle,rgba(196,133,28,.16),rgba(196,133,28,0) 68%);
+    pointer-events:none;
+  }
+  .kicker{
+    display:inline-flex;align-items:center;gap:9px;margin:0 0 18px;
+    font-size:13px;font-weight:600;letter-spacing:.02em;color:var(--muted);
+    border:1px solid var(--line);border-radius:999px;padding:7px 14px;background:rgba(255,255,255,.6);
+  }
+  .kicker i{width:7px;height:7px;border-radius:50%;background:var(--accent);display:block}
+  h1{
+    margin:0;
+    font-size:clamp(2.7rem,12vw,5.4rem);
+    line-height:1;
+    font-weight:700;
+    letter-spacing:-.015em;
+  }
+  h1 span{color:var(--accent)}
+  .lead{
+    margin:14px 0 0;
+    font-size:clamp(1.25rem,5.4vw,1.9rem);
+    font-weight:600;
+    line-height:1.45;
+  }
+  .sub{margin:10px 0 0;max-width:34ch;color:var(--muted);font-size:clamp(15px,4vw,17px)}
+  .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:10px;
+    min-height:54px;padding:0 24px;border-radius:14px;
+    font-weight:600;font-size:16px;border:1px solid transparent;
+    transition:transform .15s ease,box-shadow .2s ease,background .2s ease;
+  }
+  .btn:active{transform:translateY(1px)}
+  .btn-wa{background:var(--wa);color:#fff;box-shadow:0 10px 24px -12px rgba(31,170,84,.9)}
+  .btn-wa:hover{background:#1c9b4c}
+  .btn-ghost{border-color:var(--line);background:rgba(255,255,255,.65);color:var(--ink)}
+  .btn-ghost:hover{background:#fff}
+  .btn svg{width:21px;height:21px;fill:currentColor;flex:none}
+  .stack{
+    margin:22px 0 0;font-size:14px;color:var(--muted);
+    letter-spacing:.01em;font-weight:500;
+  }
+  .stack bdi{font-weight:600;color:#3b434f}
+
+  /* ---------- sections ---------- */
+  section{padding:clamp(36px,7vw,64px) 0}
+  .sec-head{display:flex;align-items:baseline;gap:14px;margin-bottom:22px}
+  .sec-head .num{
+    font-size:12px;font-weight:600;color:var(--accent);letter-spacing:.12em;
+    border:1px solid rgba(196,133,28,.4);border-radius:8px;padding:3px 8px;flex:none;
+  }
+  .sec-head h2{margin:0;font-size:clamp(1.45rem,5.6vw,2.1rem);font-weight:700;letter-spacing:-.01em}
+  .sec-note{margin:-10px 0 24px;color:var(--muted);font-size:15px}
+
+  /* ---------- project cards ---------- */
+  .grid{display:grid;gap:18px;grid-template-columns:1fr}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    overflow:hidden;display:flex;flex-direction:column;
+    box-shadow:0 1px 2px rgba(18,22,28,.04),0 18px 40px -34px rgba(18,22,28,.55);
+    transition:transform .18s ease,box-shadow .22s ease;
+  }
+  .card:hover{transform:translateY(-3px);box-shadow:0 1px 2px rgba(18,22,28,.05),0 26px 50px -34px rgba(18,22,28,.6)}
+  .shot{
+    margin:12px 12px 0;border-radius:16px 16px 0 0;overflow:hidden;background:#0f1319;
+    height:clamp(215px,54vw,300px);
+  }
+  .shot img{width:100%;height:100%;object-fit:cover;object-position:top center}
+  .body{padding:16px 18px 20px;display:flex;flex-direction:column;gap:8px;flex:1}
+  .card h3{margin:0;font-size:1.22rem;font-weight:700;line-height:1.35;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+  .card h3 small{font-size:.72rem;font-weight:500;color:var(--muted);letter-spacing:.02em}
+  .card p{margin:0;color:var(--muted);font-size:15.5px;line-height:1.75}
+  .tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:2px}
+  .tags span{
+    font-size:12px;font-weight:500;color:#3b434f;background:rgba(18,22,28,.055);
+    border-radius:7px;padding:3px 9px;
+  }
+  .link{
+    margin-top:auto;padding-top:10px;display:inline-flex;align-items:center;gap:6px;
+    font-size:14.5px;font-weight:600;color:var(--ink);width:fit-content;
+    border-bottom:1.5px solid rgba(196,133,28,.55);padding-bottom:2px;
+  }
+  .link:hover{color:var(--accent)}
+  .link svg{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+
+  /* ---------- ramadan visual ---------- */
+  .app{
+    margin:12px 12px 0;height:clamp(215px,54vw,300px);border-radius:16px 16px 0 0;overflow:hidden;
+    background:linear-gradient(158deg,#0e2b2a 0%,#0a1a24 55%,#080f18 100%);
+    position:relative;display:flex;align-items:center;justify-content:center;text-align:center;
+  }
+  .app::after{
+    content:"";position:absolute;width:300px;height:300px;border-radius:50%;
+    background:radial-gradient(circle,rgba(226,178,84,.28),rgba(226,178,84,0) 65%);
+    top:-90px;inset-inline-end:-70px;
+  }
+  .app-inner{position:relative;z-index:1;padding:20px}
+  .app-icon{width:64px;height:64px;margin:0 auto 10px;border-radius:16px;box-shadow:0 10px 24px -10px rgba(0,0,0,.8)}
+  .app-name{margin:0;color:#f4e6c6;font-size:1.35rem;font-weight:700;letter-spacing:.01em}
+  .app-latin{margin:2px 0 12px;color:rgba(244,230,198,.5);font-size:11px;letter-spacing:.28em;font-weight:500}
+  .chips{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin:0;padding:0;list-style:none}
+  .chips li{
+    font-size:11.5px;color:#e9dcbd;border:1px solid rgba(233,220,189,.28);
+    border-radius:999px;padding:4px 10px;background:rgba(255,255,255,.04);
+  }
+
+  /* ---------- services ---------- */
+  .services{list-style:none;margin:0;padding:0;display:grid;gap:14px;grid-template-columns:1fr}
+  .services li{
+    background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px;
+    display:flex;gap:14px;align-items:flex-start;
+  }
+  .services .ic{
+    flex:none;width:42px;height:42px;border-radius:12px;display:grid;place-items:center;
+    background:rgba(196,133,28,.12);color:var(--accent);
+  }
+  .services .ic svg{width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+  .services h3{margin:0 0 4px;font-size:1.02rem;font-weight:700}
+  .services p{margin:0;color:var(--muted);font-size:15px;line-height:1.7}
+  .solo{
+    margin:18px 0 0;padding:16px 18px;border-radius:14px;background:rgba(18,22,28,.04);
+    font-size:15px;color:#333b46;
+  }
+
+  /* ---------- contact ---------- */
+  .contact{
+    margin:clamp(20px,5vw,40px) 0 0;background:#12161c;color:#f4f1e9;
+    padding:clamp(40px,8vw,68px) 0;
+  }
+  .contact h2{margin:0 0 6px;font-size:clamp(1.7rem,6.4vw,2.6rem);font-weight:700;letter-spacing:-.01em}
+  .contact p{margin:0;color:rgba(244,241,233,.66);font-size:16px}
+  .contact .btn{margin-top:22px}
+  .contact .num{
+    margin:14px 0 0;font-size:15px;letter-spacing:.06em;color:rgba(244,241,233,.8);
+    direction:ltr;text-align:right;
+  }
+  footer{padding:26px 0 34px;font-size:13.5px;color:var(--muted);display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+
+  /* hero grid */
+  .hero-grid{display:grid;gap:26px}
+  .hero-visual{display:none}
+  @media (min-width:860px){
+    .hero-grid{grid-template-columns:1.18fr .82fr;align-items:center;gap:44px}
+    .hero-visual{display:flex;justify-content:center;position:relative}
+    .hero-visual::before{
+      content:"";position:absolute;width:340px;height:340px;border-radius:50%;
+      background:radial-gradient(circle,rgba(196,133,28,.22),rgba(196,133,28,0) 68%);
+    }
+    .phone{
+      position:relative;width:272px;border-radius:34px;border:7px solid #12161c;background:#12161c;
+      overflow:hidden;transform:rotate(-2.2deg);
+      box-shadow:0 40px 70px -34px rgba(18,22,28,.65);
+    }
+    .phone img{width:100%;height:auto;display:block;border-radius:27px}
+  }
+  @media (min-width:780px){
+    .grid{grid-template-columns:1fr 1fr;gap:22px}
+    .services{grid-template-columns:repeat(3,1fr)}
+    .services li{flex-direction:column;gap:12px;padding:22px}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none!important;scroll-behavior:auto!important}
+  }
+  a:focus-visible,.btn:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:8px}
+</style>
+</head>
+<body>
+
+<header class="hero">
+ <div class="wrap hero-grid">
+  <div class="hero-text">
+  <p class="kicker"><i></i>مطوّر تطبيقات ومواقع · قنا</p>
+  <h1>أحمد <span>محمد</span></h1>
+  <p class="lead">ببرمج تطبيقات أندرويد ومواقع.</p>
+  <p class="sub">من الفكرة للتصميم للكود للنشر، وبعمل كل حاجة بنفسي.</p>
+
+  <div class="cta">
+    <a class="btn btn-wa" href="https://wa.me/201041688525?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B+%D8%A3%D8%AD%D9%85%D8%AF%D8%8C+%D8%B4%D9%81%D8%AA+%D8%B4%D8%BA%D9%84%D9%83+%D9%88%D8%B9%D8%A7%D9%8A%D8%B2+%D8%A3%D8%AA%D9%83%D9%84%D9%85+%D9%85%D8%B9%D8%A7%D9%83." target="_blank" rel="noopener">
+      <svg viewBox="0 0 448 512" aria-hidden="true"><path d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"/></svg>
+      كلّمني على واتساب
+    </a>
+    <a class="btn btn-ghost" href="#work">شوف الشغل</a>
+  </div>
+
+  <p class="stack">بكتب <bdi>Kotlin</bdi> و<bdi>HTML</bdi> و<bdi>CSS</bdi> و<bdi>JavaScript</bdi>، وبعمل كل ده من الموبايل.</p>
+  </div>
+  <div class="hero-visual"><div class="phone"><img src="bakalorya.webp" alt="صفحة من موقع بكالوريا تانية على الموبايل" width="390" height="844"></div></div>
+ </div>
+</header>
+
+<section id="work" class="wrap">
+  <div class="sec-head"><span class="num">01</span><h2>مشاريع عملتها</h2></div>
+  <p class="sec-note">كل المواقع دي شغالة دلوقتي، تقدر تفتحها وتجربها.</p>
+
+  <div class="grid">
+
+    <article class="card">
+      <div class="app">
+        <div class="app-inner">
+          <img class="app-icon" src="ramadan-icon.png" alt="أيقونة تطبيق رمضان بلس" width="64" height="64">
+          <p class="app-name">رمضان بلس</p>
+          <p class="app-latin" dir="ltr">RAMADAN+</p>
+          <ul class="chips">
+            <li>القرآن أوفلاين</li>
+            <li>مواقيت الصلاة</li>
+            <li>أذكار</li>
+            <li>رسائل</li>
+          </ul>
+        </div>
+      </div>
+      <div class="body">
+        <h3>رمضان بلس <small>تطبيق أندرويد</small></h3>
+        <p>تطبيق عربي للقرآن ورمضان: مصحف بيشتغل من غير نت، مواقيت صلاة وأذان، أذكار وورد يومي، ورسائل بين المستخدمين جوه التطبيق.</p>
+        <div class="tags"><span>أندرويد</span><span>Kotlin</span><span>يشتغل أوفلاين</span></div>
+        <a class="link" href="https://github.com/qwaszxcvb349-arch/ramadan-plus/releases" target="_blank" rel="noopener">شوف نسخ التطبيق <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="shot"><img src="bakalorya.webp" alt="الصفحة الرئيسية لموقع بكالوريا تانية" loading="lazy" width="390" height="844"></div>
+      <div class="body">
+        <h3>بكالوريا تانية <small>موقع</small></h3>
+        <p>موقع مراجعة مجاني لطلاب تانية بكالوريا: 55 درس في العربي والإنجليزي والتاريخ والبرمجة، أسئلة وامتحانات، وخرائط ذهنية لكل درس.</p>
+        <div class="tags"><span>موقع</span><span>HTML · CSS · JS</span><span>مجاني</span></div>
+        <a class="link" href="https://bakalorya-tanya.pages.dev" target="_blank" rel="noopener">افتح الموقع <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="shot"><img src="history.webp" alt="موقع مراجعة التاريخ، الوحدة الثالثة" loading="lazy" width="390" height="844"></div>
+      <div class="body">
+        <h3>التاريخ — الوحدة الثالثة <small>موقع تفاعلي</small></h3>
+        <p>مراجعة الوحدة الثالثة في خمس محاور، بمقارنة بين فرنسا وإيطاليا وبريطانيا وإسبانيا في كروت تفتح وتتقفل من الموبايل.</p>
+        <div class="tags"><span>موقع تفاعلي</span><span>HTML · CSS · JS</span></div>
+        <a class="link" href="https://qwaszxcvb349-arch.github.io/history-unit3/" target="_blank" rel="noopener">افتح الموقع <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="shot"><img src="quiz.webp" alt="لعبة الأسئلة مين يعرف أحمد" loading="lazy" width="390" height="844"></div>
+      <div class="body">
+        <h3>مين يعرف أحمد؟ <small>لعبة أسئلة</small></h3>
+        <p>لعبة أسئلة تفاعلية: 20 سؤال، مؤقت بتظبطه بنفسك، نتيجة في الآخر، وزرار مشاركة يبعت النتيجة لأصحابك.</p>
+        <div class="tags"><span>موقع تفاعلي</span><span>مؤقت ونتيجة</span></div>
+        <a class="link" href="https://qwaszxcvb349-arch.github.io/who-knows-ahmed/" target="_blank" rel="noopener">افتح الموقع <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<section id="services" class="wrap">
+  <div class="sec-head"><span class="num">02</span><h2>إيه اللي بعمله</h2></div>
+
+  <ul class="services">
+    <li>
+      <span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M7 14h6"/></svg></span>
+      <div>
+        <h3>مواقع للمحلات</h3>
+        <p>موقع سريع يفتح على الموبايل: شغلك، صور، ورقم واتساب يوصل العميل ليك على طول.</p>
+      </div>
+    </li>
+    <li>
+      <span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H4z"/><path d="M9 20h6M12 16v4"/><path d="M8 9h8"/></svg></span>
+      <div>
+        <h3>عروض تقديمية لمشاريع التخرج</h3>
+        <p>عرض مرتب لمشروع تخرجك، يتقري من الموبايل ويتطبع.</p>
+      </div>
+    </li>
+    <li>
+      <span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/></svg></span>
+      <div>
+        <h3>تطبيقات أندرويد</h3>
+        <p>تطبيق لمشروعك أو فكرتك، بواجهة عربية وسهلة.</p>
+      </div>
+    </li>
+  </ul>
+
+  <p class="solo">بشتغل لوحدي من أول الفكرة لحد النشر، وبعد التسليم بفضل موجود لو محتاج تعديل.</p>
+</section>
+
+<section class="contact">
+  <div class="wrap">
+    <h2>عندك فكرة؟</h2>
+    <p>ابعتلي على واتساب وقولي عايز إيه.</p>
+    <a class="btn btn-wa" href="https://wa.me/201041688525?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B+%D8%A3%D8%AD%D9%85%D8%AF%D8%8C+%D8%B4%D9%81%D8%AA+%D8%B4%D8%BA%D9%84%D9%83+%D9%88%D8%B9%D8%A7%D9%8A%D8%B2+%D8%A3%D8%AA%D9%83%D9%84%D9%85+%D9%85%D8%B9%D8%A7%D9%83." target="_blank" rel="noopener">
+      <svg viewBox="0 0 448 512" aria-hidden="true"><path d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"/></svg>
+      كلّمني على واتساب
+    </a>
+    <p class="num">01041688525</p>
+  </div>
+</section>
+
+<div class="wrap">
+  <footer>
+    <span>أحمد محمد — قنا، مصر</span>
+    <span>2026</span>
+  </footer>
+</div>
+
+</body>
+</html>
